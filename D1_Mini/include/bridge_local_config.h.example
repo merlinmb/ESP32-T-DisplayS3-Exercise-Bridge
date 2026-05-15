@@ -1,0 +1,18 @@
+// Copy this file to bridge_local_config.h and customize your local defaults.
+// bridge_local_config.h is git-ignored and should never be committed.
+
+#define BRIDGE_SERVER_URL "http://192.168.1.50:8082/api/exercise-load"
+#define BRIDGE_BRIGHTNESS 100
+#define BRIDGE_SCREEN_SWITCH_SECS 15
+#define BRIDGE_REFRESH_INTERVAL_MIN 30
+#define BRIDGE_HISTORY_MONTHS 6
+#define BRIDGE_ANIM_TOP_PCT 20
+#define BRIDGE_ANIM_PERIOD_MS 2000
+#define BRIDGE_FLIP_SCREEN 0
+
+#define BRIDGE_MQTT_BROKER ""
+#define BRIDGE_MQTT_PORT 1883
+#define BRIDGE_MQTT_LCD_TOPIC "cmnd/your-bridge/brightnesspercentage"
+
+#define BRIDGE_PORTAL_SSID "ESP-Bridge-Setup"
+#define BRIDGE_PORTAL_PASSWORD "your_setup_ap_password"
